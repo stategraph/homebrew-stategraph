@@ -1,12 +1,12 @@
 class Stategraph < Formula
   desc "Terraform state management and visualization CLI"
   homepage "https://stategraph.com"
-  version "4.0.2"
+  version "4.0.3"
   license "STATEGRAPH-LICENSE"
   depends_on arch: :arm64
 
-  url "https://github.com/stategraph/releases/releases/download/4.0.2/stategraph-4.0.2-macos-arm64.tar.gz"
-  sha256 "4b89ca7f082df2834fd23af3c58e0c9ebb368a76cdf1450c13200cfbb16fc6a5"
+  url "https://github.com/stategraph/releases/releases/download/4.0.3/stategraph-4.0.3-macos-arm64.tar.gz"
+  sha256 "ae2a31aaa64442ba008125204ab5a6fb711e2765cbb2f173046499c0adec9a76"
 
   def install
     bin.install "stategraph"
